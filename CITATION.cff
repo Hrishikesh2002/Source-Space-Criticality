@@ -6,11 +6,11 @@ authors:
   - family-names: Pable
     given-names: Hrishikesh
   - family-names: Pham
-    given-names: Duy
+    given-names: Martin D.
   - family-names: D'Angiulli
     given-names: Amedeo
   - family-names: Chhabra
-    given-names: Rahul
+    given-names: Robin
 license: MIT
 preferred-citation:
   type: article
@@ -21,8 +21,8 @@ preferred-citation:
     - family-names: Pable
       given-names: Hrishikesh
     - family-names: Pham
-      given-names: Duy
+      given-names: Martin D.
     - family-names: D'Angiulli
       given-names: Amedeo
     - family-names: Chhabra
-      given-names: Rahul
+      given-names: Robin

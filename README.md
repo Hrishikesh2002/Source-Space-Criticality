@@ -107,7 +107,7 @@ See `CITATION.cff`, or:
 
 ```bibtex
 @article{pable_criticality_eeg,
-  author  = {Pable, Hrishikesh and Pham, Duy and D'Angiulli, Amedeo and Chhabra, Rahul},
+  author  = {Pable, Hrishikesh and Pham, Martin D. and D'Angiulli, Amedeo and Chhabra, Robin},
   title   = {Temporal Persistence of Cortical Activity Increases During Memory Encoding: A Validated Source-Space Analysis of Criticality-Related EEG Measures},
   journal = {Frontiers in Computational Neuroscience},
   year    = {2026}
