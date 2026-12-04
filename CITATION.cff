@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "Source-space criticality-related EEG measures during memory encoding"
+type: software
+authors:
+  - family-names: Pable
+    given-names: Hrishikesh
+  - family-names: Pham
+    given-names: Duy
+  - family-names: D'Angiulli
+    given-names: Amedeo
+  - family-names: Chhabra
+    given-names: Rahul
+license: MIT
+preferred-citation:
+  type: article
+  title: "Temporal Persistence of Cortical Activity Increases During Memory Encoding: A Validated Source-Space Analysis of Criticality-Related EEG Measures"
+  journal: "Frontiers in Computational Neuroscience"
+  year: 2026
+  authors:
+    - family-names: Pable
+      given-names: Hrishikesh
+    - family-names: Pham
+      given-names: Duy
+    - family-names: D'Angiulli
+      given-names: Amedeo
+    - family-names: Chhabra
+      given-names: Rahul

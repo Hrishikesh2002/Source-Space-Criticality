@@ -1,0 +1,18 @@
+# Versions are those used to produce the paper's results (Python 3.10, Linux).
+name: criticality
+channels: [conda-forge]
+dependencies:
+  - python=3.10
+  - pip
+  - numpy=2.2.5
+  - scipy=1.15.3
+  - pandas=2.3.3
+  - matplotlib=3.10.9
+  - mne=1.12.1
+  - scikit-learn=1.7.2
+  - statsmodels=0.15.0
+  - joblib=1.5.3
+  - nibabel=5.4.2
+  - nilearn=0.14.0
+  - pip:
+      - -e .

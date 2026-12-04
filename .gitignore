@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+*.log
+work/
+ds004148/
+# Never commit participant data or derived per-subject results
+*.cnt
+*.fif
+*.set
+*.edf
+*.bdf
+*.npy
+*.npz
+*.mgz
+*.csv
+!examples/*.csv
+cognitive_scores*
+*.docx
+*.zip
+results*/
+*_results/
+*_cal/
+.ipynb_checkpoints/
