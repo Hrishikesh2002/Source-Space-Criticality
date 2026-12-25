@@ -2,7 +2,7 @@
 
 Official implementation of
 
-> Pable H., Pham D., D'Angiulli A., Chhabra R. **Temporal Persistence of Cortical Activity Increases During Memory Encoding: A Validated Source-Space Analysis of Criticality-Related EEG Measures.** *Frontiers in Computational Neuroscience* (accepted). <!-- TODO: add volume, article number and DOI -->
+> Pable H., Pham M. D., D'Angiulli A., Chhabra R. (2026). **Temporal persistence of cortical activity increases during memory encoding: a validated source-space analysis of criticality-related EEG measures.** *Frontiers in Computational Neuroscience*, 20. https://doi.org/10.3389/fncom.2026.1986869
 
 ## What this repository contains
 
@@ -108,12 +108,15 @@ See `CITATION.cff`, or:
 ```bibtex
 @article{pable_criticality_eeg,
   author  = {Pable, Hrishikesh and Pham, Martin D. and D'Angiulli, Amedeo and Chhabra, Robin},
-  title   = {Temporal Persistence of Cortical Activity Increases During Memory Encoding: A Validated Source-Space Analysis of Criticality-Related EEG Measures},
+  title   = {Temporal persistence of cortical activity increases during memory encoding: a validated source-space analysis of criticality-related {EEG} measures},
   journal = {Frontiers in Computational Neuroscience},
-  year    = {2026}
+  volume  = {20},
+  year    = {2026},
+  issn    = {1662-5188},
+  doi     = {10.3389/fncom.2026.1986869},
+  url     = {https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2026.1986869}
 }
 ```
-<!-- TODO: replace with the final reference (volume, article number, DOI) -->
 
 ## Licence
 
